@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">WellnessApp_Shem</string>
+    <string name="meditation">
+        This are the benefits of meditation to both the young and the old:\n \n
+        1.Reduces Stress
+Meditation helps calm the mind and lowers cortisol (the stress hormone), making you feel more relaxed and balanced.\n
+\n 2.Improves Focus and Concentration
+Regular practice trains your attention, helping you stay focused longer and reduce distractions.\n
+\n 3.Enhances Emotional Well-Being
+It can reduce symptoms of anxiety and depression while promoting a more positive outlook on life.\n
+\n 4.Promotes Better Sleep
+Meditation relaxes the nervous system, making it easier to fall asleep and improve sleep quality.\n
+\n 5.Increases Self-Awareness
+It encourages mindfulness, helping you better understand your thoughts, emotions, and behaviors.\n
+    </string>
+    <string name="hydration_alert">
+        1. Start Your Day with Water\n \n
+
+Drink 1–2 glasses of water right after waking up. \n
+
+Benefits:\n \n
+
+Rehydrates your body after sleep\n
+Boosts metabolism\n
+Helps flush out toxins\n
+\n 2. Eat Water-Rich Foods\n \n
+
+Include foods like watermelon, cucumber, oranges, and lettuce in your meals.\n
+
+Benefits:\n \n
+
+Adds to your daily fluid intake\n
+Provides vitamins and minerals\n
+Keeps you feeling full and refreshed\n \n
+3. Carry a Water Bottle\n \n
+
+Keep a reusable bottle with you throughout the day.\n
+
+Benefits:\n \n
+
+Encourages consistent sipping\n
+Helps track how much water you drink\n
+Reduces chances of dehydration\n \n
+4. Drink Water Before and After Exercise\n\n
+
+Make it a habit to hydrate around physical activity like running or gym workouts.\n
+
+Benefits:\n\n
+
+Prevents fatigue and muscle cramps\n
+Regulates body temperature\n
+Improves performance and recovery\n\n
+5. Replace Sugary Drinks with Water or Herbal Tea\n\n
+
+Choose water or natural drinks instead of sodas.\n
+
+Benefits:\n
+
+Reduces sugar intake\n
+Supports better digestion\n
+Keeps your body properly hydrated without extra calories\n
+    </string>
+    <string name="start_exercise">
+        This are some of the benefits of exercise:\n\n
+       1.Improves heart health\n \n
+Exercise strengthens your heart and improves circulation, reducing the risk of conditions like Heart Disease and high blood pressure.
+\n 2.Helps with weight management\n\n
+Physical activity burns calories and boosts metabolism, making it easier to maintain or lose weight.
+\n3.Boosts mental health\n\n
+Exercise releases endorphins (feel-good hormones), helping reduce stress, anxiety, and symptoms of Depression.
+\n4.Strengthens muscles and bones\n\n
+Activities like Strength Training improve muscle mass and bone density, lowering the risk of fractures and conditions like osteoporosis.
+\n5.Increases energy levels\n\n
+Regular exercise improves endurance and overall fitness, helping you feel more energetic throughout the day.
+        
+    </string>
+    <string name="daily_motivation">
+        This are some of the daily motivation to a health life style:\n\n
+        1.Small steps every day lead to big results.\n\n
+You don’t need to be perfect—just consistent. Even a short walk or healthy meal matters.
+\n\n2.Your body deserves care, not neglect.\n
+Treat your body with respect through good food, rest, and movement.
+\n\n3.Progress, not perfection.\n
+Missing one workout or eating something unhealthy doesn’t ruin everything—just keep going.
+\n\n4.Energy follows action.\n
+The more you move and stay active, the more energized and productive you’ll feel.
+\n\n5.You’re investing in your future self.\n
+Every healthy choice today helps prevent issues like Type 2 Diabetes and improves long-term well-being.
+    </string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".NutritionAdvice">
+
+<!--    text view-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nutrition Value"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:background="#8BC34A"
+        android:padding="20dp"
+        android:textColor="@color/black"/>
+
+<!--    image view-->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/image6"
+        android:layout_margin="10dp"
+        android:scaleType="center"/>
+
+<!--    text view-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="This are the available foods that are nutrisious \n\t 1. Mishkaki \n\t 2. Mashroom \n\t 3. Rice \n\t 4. Boiled Eggs \n\t 5.  Steamed Vegitables"/>
+
+</LinearLayout>
