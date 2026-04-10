@@ -1,7 +1,7 @@
 package com.example.wellnessapp_shem
 
 import android.content.Intent
-import com.google.android.gms.ads.AdRequest
+
 import android.os.Bundle
 import android.widget.Button
 import androidx.activity.enableEdgeToEdge
@@ -13,7 +13,7 @@ import com.google.android.gms.ads.LoadAdError
 import com.google.android.gms.ads.MobileAds
 import com.google.android.gms.ads.interstitial.InterstitialAd
 import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback
-
+import com.google.android.gms.ads.AdRequest
 class MainActivity : AppCompatActivity() {
 //    local variable to hold ads
     private var mInterstitialAd : InterstitialAd?=null
